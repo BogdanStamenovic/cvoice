@@ -46,3 +46,6 @@ commands:
 # ~/.claude/skills on any install (client or server role) — the skill only needs the
 # `cvoice` client, which every role has.
 skill: skills/cvoice
+
+dependencies:
+  - python
